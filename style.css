@@ -123,3 +123,6 @@ dialog p{min-height:44px;padding:10px 20px;text-align:center}
   .teostus>p{text-align:center;transform:rotate(90deg)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.minust a,footer a{display:inline-block;padding-block:10px}
+.minust h2+p{margin-top:8px;margin-bottom:-2px}
+.syn{color:var(--hall)}
